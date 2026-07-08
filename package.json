@@ -4,10 +4,10 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "dev:server": "node server/server.js",
-    "build": "vite build",
-    "start": "node server/server.js",
+    "dev": "node init && vite",
+    "dev:server": "node init && node server/server.js",
+    "build": "node init && vite build",
+    "start": "node init && node server/server.js",
     "lint": "eslint .",
     "preview": "vite preview",
     "vercel-build": "npm run build"
